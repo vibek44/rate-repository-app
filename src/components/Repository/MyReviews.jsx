@@ -1,15 +1,10 @@
-import {
-  View,
-  Text,
-  FlatList,
-  ActivityIndicator,
-  StyleSheet,
-} from "react-native";
+import { View, FlatList, ActivityIndicator, StyleSheet } from "react-native";
 import { useUser } from "../../hooks/useUser";
 import ItemSeparator from "./ItemSeparater";
 import { spacing } from "../../theme";
 import ReviewRepository from "./ReviewRepository";
-
+import Text from "../Text";
+import ErrorBoard from "../ErrorBoard";
 const styles = StyleSheet.create({
   textContainer: {
     marginTop: spacing.sm,
@@ -31,11 +26,7 @@ const MyReviews = () => {
     );
   }
   if (error) {
-    return (
-      <View style={styles.textContainer}>
-        <Text color="Alert">SomeThing happen! Try again later! </Text>
-      </View>
-    );
+    return <ErrorBoard error={error} />;
   }
 
   return (
