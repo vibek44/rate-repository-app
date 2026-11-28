@@ -6,6 +6,7 @@ import RepositoryItem from "./RepositoryItem";
 import ReviewRepository from "./ReviewRepository";
 import ItemSeparator from "./ItemSeparater";
 import { spacing } from "../../theme";
+import ErrorBoard from "../ErrorBoard";
 
 const styles = StyleSheet.create({
   textContainer: {
@@ -29,11 +30,7 @@ const SingleRepository = () => {
     );
   }
   if (error) {
-    return (
-      <View style={styles.textContainer}>
-        <Text color="Alert">SomeThing happen! Try again later! </Text>
-      </View>
-    );
+    return <ErrorBoard error={error} />;
   }
 
   return (
