@@ -35,7 +35,7 @@ const styles = StyleSheet.create({
   },
 });
 
-const SignInContainer = ({ onSubmit }) => {
+const SignInContainer = ({ onSubmit, error }) => {
   const formik = useFormik({
     initialValues: { username: "", password: "" },
     validationSchema: SignInSchema,
@@ -44,6 +44,11 @@ const SignInContainer = ({ onSubmit }) => {
 
   return (
     <View style={styles.container}>
+      {error && (
+        <View style={styles.container}>
+          <Text color="Alert">{error}</Text>
+        </View>
+      )}
       <View style={styles.subContainer}>
         <TextInput
           placeholder="UserName"
