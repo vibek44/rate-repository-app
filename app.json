@@ -20,10 +20,25 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.vibeksteam.raterepositoryapp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "5fd02dc8-13f0-4c46-bc66-94dc728ae444"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/5fd02dc8-13f0-4c46-bc66-94dc728ae444"
+    },
+    "plugins": [
+      "expo-font"
+    ]
   }
 }
