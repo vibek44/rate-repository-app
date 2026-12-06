@@ -29,7 +29,7 @@ const AppBar = () => {
       >
         <Link to="/">
           <Text color="primary" fontSize="subheading" fontWeight="bold">
-            Repositoriess
+            Repositories
           </Text>
         </Link>
         {me && (
