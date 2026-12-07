@@ -46,7 +46,7 @@ const styles = StyleSheet.create({
 const ReviewRepository = ({ item, isPressable }) => {
   const [id, setId] = useState();
   const [removeReview, result] = useDeleteReview();
-  const navigate = isPressable ? useNavigate() : undefined;
+  const navigate = useNavigate();
   const date = format(item.node.createdAt, "dd MMM yyyy");
   useEffect(() => {
     if (!id) return;
