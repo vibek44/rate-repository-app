@@ -4,7 +4,7 @@ import ItemSeparator from "./ItemSeparater";
 import SelectMenu from "./SelectMenu";
 import SearchBar from "./SearchBar";
 
-export const RepositoryListContainer = ({
+const RepositoryListContainer = ({
   repositories,
   handleVariables,
   label,
@@ -33,6 +33,7 @@ export const RepositoryListContainer = ({
         </>
       }
       onEndReached={fetchMore}
+      onEndReachedThreshold={0.2}
       keyExtractor={(item) => item.id}
     />
   );
