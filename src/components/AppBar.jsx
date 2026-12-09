@@ -24,6 +24,7 @@ const AppBar = () => {
     <View style={styles.outerContainer}>
       <ScrollView
         horizontal={true}
+        key={me ? "logged-in" : "logged:out"}
         showsHorizontalScrollIndicator={false}
         contentContainerStyle={styles.innerContainer}
       >
